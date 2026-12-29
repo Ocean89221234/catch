@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WC8BZNCP');</script>
+<!-- End Google Tag Manager -->
+<title>破曉戰線｜遊戲官網概念設計</title>
+<meta name="description" content="虛構射擊遊戲《破曉戰線》的官網概念設計。張凱淇個人作品。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/noto900.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WC8BZNCP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="worn" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035 .09" numOctaves="4" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 8.3" result="h"/><feComposite in="SourceGraphic" in2="h" operator="in"/></filter></svg>
+<header class="top"><a class="logo" href="#hero">破曉戰線</a>
+<nav aria-label="主選單"><a href="#maps">戰場</a><a href="#units">特種部隊</a><a href="#air">空中支援</a><a href="#gear">新手專區</a></nav>
+<a class="btn small" href="#spec">下載遊戲</a></header>
+<main id="shake">
+<section class="hero" id="hero">
+<div class="bg" id="herobg"></div><canvas id="fx" aria-hidden="true"></canvas>
+<div class="lock"><h1>破曉戰線</h1><p>喚醒你心中的勇者</p>
+<div class="acts"><a class="btn" href="#units">選擇部隊</a><a class="btn line" href="#air">呼叫空中支援</a></div></div>
+</section>
+
+<section class="maps" id="maps" aria-label="戰場">
+<div class="views"><img src="img/hero.jpg" alt="" class="on"><img src="img/snow.jpg" alt=""><img src="img/desert.jpg" alt=""><img src="img/coast.jpg" alt=""></div>
+<div class="mtext" aria-live="polite"><h2 id="mt">焦土之城</h2><p id="md">整座城市都在燃燒。每一棟樓都能打穿，也都可能倒在你頭上。</p></div>
+<div class="thumbs" role="group" aria-label="選擇戰場"><button aria-pressed="true"><img src="img/hero.jpg" alt=""><span>焦土之城</span></button><button aria-pressed="false"><img src="img/snow.jpg" alt=""><span>白色死線</span></button><button aria-pressed="false"><img src="img/desert.jpg" alt=""><span>熔金沙海</span></button><button aria-pressed="false"><img src="img/coast.jpg" alt=""><span>黑潮灣</span></button></div>
+</section>
+
+<section class="units" id="units">
+<h2>三支特種部隊，<br>只留最狠的人</h2>
+<div class="row">
+<article tabindex="0" style="--i:url(../img/u1.jpg)"><h3>寒鋒</h3><p>遠距狙擊與偵察。一發子彈，換一條防線。</p><dl><dt>火力</dt><dd style="--v:70%"></dd><dt>機動</dt><dd style="--v:60%"></dd><dt>隱蔽</dt><dd style="--v:100%"></dd></dl></article>
+<article tabindex="0" style="--i:url(../img/u2.jpg)"><h3>烈火</h3><p>正面突破，專拆工事。爆炸聲就是他們的門鈴。</p><dl><dt>火力</dt><dd style="--v:100%"></dd><dt>機動</dt><dd style="--v:50%"></dd><dt>隱蔽</dt><dd style="--v:20%"></dd></dl></article>
+<article tabindex="0" style="--i:url(../img/u3.jpg)"><h3>灰燼</h3><p>夜間滲透與救援。等你發現，人已經被帶走。</p><dl><dt>火力</dt><dd style="--v:50%"></dd><dt>機動</dt><dd style="--v:100%"></dd><dt>隱蔽</dt><dd style="--v:80%"></dd></dl></article>
+</div></section>
+
+<section class="air" id="air"><div class="in">
+<h2>空中強襲<br>火力支援</h2>
+<p>據點攻不下來？報座標，剩下的交給天上。</p>
+<div class="call"><span id="co">25°02′21″ N 121°30′41″ E</span><button id="strike">呼叫支援</button></div>
+<p class="log" id="log" role="status">戰機待命中</p>
+</div></section>
+
+<section class="gear" id="gear"><div class="in">
+<div><h2>新手登入，直接送槍</h2><p>首次登入就把 KR-7 突擊步槍扛走，第一場就能打。</p><button class="btn" id="claim" aria-pressed="false">領取 KR-7</button></div>
+<dl><div><dt>射速</dt><dd>720<small>發／分</small></dd></div><div><dt>彈匣</dt><dd>40<small>發</small></dd></div><div><dt>模式</dt><dd>全自動<small>可切半自動</small></dd></div></dl>
+</div></section>
+
+<section class="news"><h2>戰情快報</h2>
+<div class="cards"><article><img src="img/snow.jpg" alt="暴風雪中的部隊" loading="lazy"><h3>白色死線開放，能見度只剩五十公尺</h3><p>暴風雪會隨時間變大，熱顯像也會失靈。</p></article>
+<article><img src="img/desert.jpg" alt="沙漠中的戰車" loading="lazy"><h3>重型戰車參戰，步兵請先找掩護</h3><p>三人一組操作，主砲能轟掉整面牆。</p></article>
+<article><img src="img/coast.jpg" alt="夜間直升機搜索海岸" loading="lazy"><h3>夜戰模式上線，被探照燈照到就完了</h3><p>黑潮灣全面斷電，只剩雨聲和槍火。</p></article></div></section>
+
+<section class="spec" id="spec"><div class="in"><h2>系統需求</h2>
+<table><thead><tr><td></td><th scope="col">最低</th><th scope="col">建議</th></tr></thead><tbody>
+<tr><th scope="row">作業系統</th><td>Windows 10 64 位元</td><td>Windows 11 64 位元</td></tr><tr><th scope="row">處理器</th><td>六核心 3.2 GHz</td><td>八核心 3.8 GHz</td></tr><tr><th scope="row">記憶體</th><td>16 GB</td><td>32 GB</td></tr><tr><th scope="row">顯示卡</th><td>6 GB 顯示記憶體</td><td>12 GB 顯示記憶體</td></tr><tr><th scope="row">儲存空間</th><td>80 GB SSD</td><td>80 GB NVMe SSD</td></tr></tbody></table></div></section>
+</main>
+<footer><p>《破曉戰線》為虛構遊戲，本頁是張凱淇的個人概念設計，不提供下載。</p><a href="../web_03.html">回到作品說明</a></footer>
+<canvas id="boom" aria-hidden="true"></canvas>
+<script src="js/main.js"></script>
+</body>
+</html>

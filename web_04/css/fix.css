@@ -1,0 +1,19 @@
+/* 錯誤修正：不更動原本的設計 */
+/* 欄列直接放在 body 底下，負邊界會讓右側多出一條空白 */
+html{overflow-x:hidden}
+body{overflow-x:clip}
+body{background:#151515}
+/* 平板寬度時，藍色區塊左右露出空白 */
+@media (max-width:1199px){body>.container{width:100%}}
+/* 平板寬度時，紅色說明區的第一行被擠到右邊 */
+#hero form .form-group .h4bg_color{clear:both}
+/* 圖片按鈕改成真正的按鈕，外觀不變 */
+.img-btn{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}
+/* 手機版標誌與選單鈕擠成兩排，改回同一排 */
+@media (max-width:767px){
+  #mainNav .navbar-header:first-child{float:right;margin:0}
+  #mainNav span.navbar-header{float:left;margin:0}
+  #mainNav .navbar-brand{margin-left:0;padding:6px 10px}
+  #mainNav .navbar-brand img{width:200px;height:auto}
+  #mainNav .navbar-collapse{clear:both}
+}
